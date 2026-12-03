@@ -1,0 +1,1501 @@
+client_id,age_band,gender,region
+CL00001,80+,,Yorkshire
+CL00002,65-79,Female, london
+CL00003,18-25,Prefer not to say,Midlands
+CL00004,18-25,Female,South West
+CL00005,41-64,,North West
+CL00006,65-79,Prefer not to say,London
+CL00007,65-79,Prefer not to say,South East
+CL00008,80+,Female,Midlands
+CL00009,18-25,Male, london
+CL00010,41-64,Male,South West
+CL00011,26-40,,Midlands
+CL00012,65-79,Female,South East
+CL00013,65-79,,Yorkshire
+CL00014,41-64,Male, london
+CL00015,65-79,Prefer not to say,South West
+CL00016,65-79,Prefer not to say,South West
+CL00017,65-79,Male,South East
+CL00018,18-25,Male,South East
+CL00019,26-40,Male,London
+CL00020,65-79,Male,North West
+CL00021,41-64,Female,South East
+CL00022,65-79,Prefer not to say,Yorkshire
+CL00023,80+,Prefer not to say,South East
+CL00024,80+,Female,Midlands
+CL00025,80+,,Midlands
+CL00026,65-79,,London
+CL00027,65-79,,London
+CL00028,26-40,Female,South East
+CL00029,65-79,Male,London
+CL00030,41-64,Female,London
+CL00031,18-25,Male,Yorkshire
+CL00032,18-25,Prefer not to say,Yorkshire
+CL00033,18-25,Female, london
+CL00034,26-40,,South East
+CL00035,41-64,Prefer not to say,Yorkshire
+CL00036,41-64,,London
+CL00037,18-25,,Midlands
+CL00038,65-79,,North West
+CL00039,18-25,Male,London
+CL00040,41-64,Prefer not to say,Midlands
+CL00041,26-40,Female,South East
+CL00042,80+,Prefer not to say,South East
+CL00043,80+,Female, london
+CL00044,80+,Prefer not to say,South West
+CL00045,18-25,Prefer not to say,Yorkshire
+CL00046,41-64,Male,North West
+CL00047,26-40,Prefer not to say,South West
+CL00048,26-40,Male, london
+CL00049,26-40,,South West
+CL00050,26-40,Male,Yorkshire
+CL00051,65-79,Prefer not to say,South West
+CL00052,18-25,Female, london
+CL00053,41-64,,North West
+CL00054,26-40,Prefer not to say,Midlands
+CL00055,41-64,Prefer not to say,London
+CL00056,26-40,Female,South East
+CL00057,65-79,Male,North West
+CL00058,26-40,,Yorkshire
+CL00059,80+,Female,Midlands
+CL00060,41-64,Female, london
+CL00061,18-25,, london
+CL00062,26-40,,South East
+CL00063,65-79,Prefer not to say,London
+CL00064,65-79,,Midlands
+CL00065,18-25,Male,South East
+CL00066,26-40,Female,South East
+CL00067,80+,, london
+CL00068,26-40,,South West
+CL00069,41-64,Male,Yorkshire
+CL00070,80+,Male,London
+CL00071,18-25,Female,Yorkshire
+CL00072,26-40,, london
+CL00073,26-40,Male,London
+CL00074,41-64,Male,North West
+CL00075,80+,Male, london
+CL00076,80+,Prefer not to say,North West
+CL00077,80+,, london
+CL00078,26-40,Female,South West
+CL00079,41-64,,South West
+CL00080,80+,, london
+CL00081,80+,Male,Yorkshire
+CL00082,26-40,Female, london
+CL00083,65-79,Male,Yorkshire
+CL00084,18-25,Male,South East
+CL00085,26-40,,Yorkshire
+CL00086,18-25,Female,North West
+CL00087,80+,, london
+CL00088,18-25,Female,South East
+CL00089,26-40,Prefer not to say,London
+CL00090,18-25,,Yorkshire
+CL00091,18-25,Female,Midlands
+CL00092,41-64,Male,South West
+CL00093,41-64,,Yorkshire
+CL00094,80+,,Yorkshire
+CL00095,26-40,Prefer not to say,Yorkshire
+CL00096,26-40,,South East
+CL00097,65-79,Female,Midlands
+CL00098,65-79,Prefer not to say,London
+CL00099,26-40,,London
+CL00100,26-40,Prefer not to say, london
+CL00101,18-25,Male,South West
+CL00102,41-64,Male,North West
+CL00103,26-40,,South East
+CL00104,18-25,,Midlands
+CL00105,26-40,Male,South East
+CL00106,65-79,,North West
+CL00107,65-79,Male,North West
+CL00108,41-64,Female,South West
+CL00109,41-64,Female,North West
+CL00110,80+,,Midlands
+CL00111,18-25,,North West
+CL00112,80+,Prefer not to say,Yorkshire
+CL00113,18-25,Female, london
+CL00114,26-40,Female,London
+CL00115,41-64,Prefer not to say,London
+CL00116,26-40,Prefer not to say, london
+CL00117,26-40,, london
+CL00118,41-64,,South East
+CL00119,80+,,South West
+CL00120,41-64,Female,North West
+CL00121,18-25,Male,Midlands
+CL00122,18-25,Prefer not to say,London
+CL00123,18-25,Prefer not to say,London
+CL00124,80+,Male,London
+CL00125,41-64,Female,Midlands
+CL00126,18-25,Prefer not to say,Yorkshire
+CL00127,65-79,Prefer not to say,Yorkshire
+CL00128,26-40,Female,Yorkshire
+CL00129,26-40,Female,South East
+CL00130,41-64,Female,South East
+CL00131,26-40,Prefer not to say,South West
+CL00132,41-64,Male,North West
+CL00133,65-79,Male,North West
+CL00134,41-64,Female,North West
+CL00135,18-25,Female,London
+CL00136,80+,Male,Yorkshire
+CL00137,65-79,Male,Midlands
+CL00138,18-25,,South West
+CL00139,65-79,,Yorkshire
+CL00140,41-64,Male,South East
+CL00141,41-64,Male, london
+CL00142,26-40,,North West
+CL00143,18-25,Male,London
+CL00144,18-25,Prefer not to say,Midlands
+CL00145,26-40,Female,London
+CL00146,65-79,Prefer not to say,Yorkshire
+CL00147,26-40,Prefer not to say,London
+CL00148,65-79,Male,South East
+CL00149,41-64,,London
+CL00150,41-64,Prefer not to say,North West
+CL00151,80+,Prefer not to say,South East
+CL00152,18-25,Prefer not to say,South East
+CL00153,41-64,Male,London
+CL00154,41-64,,London
+CL00155,65-79,Prefer not to say,Yorkshire
+CL00156,26-40,Male,Yorkshire
+CL00157,18-25,Female,North West
+CL00158,18-25,Male,Midlands
+CL00159,80+,Female,Midlands
+CL00160,18-25,Prefer not to say,North West
+CL00161,26-40,Female,Yorkshire
+CL00162,80+,Male,South West
+CL00163,80+,, london
+CL00164,41-64,,South East
+CL00165,41-64,Male,London
+CL00166,80+,,South West
+CL00167,80+,Male,Yorkshire
+CL00168,80+,Female, london
+CL00169,80+,Male,London
+CL00170,18-25,Female,South East
+CL00171,41-64,Female,Midlands
+CL00172,65-79,Female,South West
+CL00173,18-25,Male,Midlands
+CL00174,41-64,Female,Midlands
+CL00175,18-25,Female,South West
+CL00176,80+,Female,South West
+CL00177,65-79,Prefer not to say, london
+CL00178,18-25,Prefer not to say,South East
+CL00179,26-40,Male,South West
+CL00180,65-79,, london
+CL00181,65-79,Female,Midlands
+CL00182,41-64,Female,Yorkshire
+CL00183,26-40,Female,Yorkshire
+CL00184,26-40,Prefer not to say,North West
+CL00185,41-64,Male,London
+CL00186,65-79,Female,Midlands
+CL00187,41-64,Female,South West
+CL00188,26-40,,North West
+CL00189,80+,Prefer not to say,Midlands
+CL00190,65-79,, london
+CL00191,18-25,Male,North West
+CL00192,18-25,,London
+CL00193,41-64,,London
+CL00194,80+,,North West
+CL00195,65-79,Male,South East
+CL00196,18-25,Female,South East
+CL00197,80+,Prefer not to say,North West
+CL00198,26-40,Prefer not to say,London
+CL00199,41-64,Male,Midlands
+CL00200,65-79,,London
+CL00201,26-40,Female,Midlands
+CL00202,65-79,,North West
+CL00203,26-40,,North West
+CL00204,65-79,Prefer not to say,London
+CL00205,41-64,Female,North West
+CL00206,41-64,,London
+CL00207,26-40,Female,South West
+CL00208,41-64,Prefer not to say,North West
+CL00209,18-25,,Midlands
+CL00210,80+,Female,North West
+CL00211,65-79,Prefer not to say, london
+CL00212,18-25,Prefer not to say,London
+CL00213,18-25,Prefer not to say,South West
+CL00214,26-40,Male,North West
+CL00215,65-79,Prefer not to say,South East
+CL00216,41-64,,London
+CL00217,65-79,Male,South West
+CL00218,18-25,Female,South West
+CL00219,65-79,,Yorkshire
+CL00220,26-40,Prefer not to say,Midlands
+CL00221,18-25,Male,South East
+CL00222,65-79,,North West
+CL00223,41-64,Prefer not to say,North West
+CL00224,41-64,,South West
+CL00225,26-40,Prefer not to say,Midlands
+CL00226,80+,,London
+CL00227,26-40,Male,London
+CL00228,26-40,,Yorkshire
+CL00229,26-40,,North West
+CL00230,65-79,,South East
+CL00231,80+,Male,South East
+CL00232,18-25,Male,North West
+CL00233,80+,Female,North West
+CL00234,26-40,Prefer not to say,North West
+CL00235,80+,Male,London
+CL00236,65-79,,Midlands
+CL00237,80+,Male,Midlands
+CL00238,41-64,Prefer not to say, london
+CL00239,18-25,,North West
+CL00240,80+,Prefer not to say,South East
+CL00241,80+,Male,London
+CL00242,41-64,Male,Midlands
+CL00243,65-79,,Midlands
+CL00244,41-64,Female,South East
+CL00245,18-25,,South West
+CL00246,65-79,,London
+CL00247,18-25,, london
+CL00248,80+,,Midlands
+CL00249,26-40,Female,South East
+CL00250,26-40,Male,Yorkshire
+CL00251,18-25,,London
+CL00252,80+,Female,London
+CL00253,26-40,Male,Yorkshire
+CL00254,18-25,Prefer not to say,South East
+CL00255,41-64,,South West
+CL00256,18-25,Female,London
+CL00257,41-64,Male,Midlands
+CL00258,41-64,Male, london
+CL00259,80+,Female,London
+CL00260,80+,Prefer not to say,Midlands
+CL00261,41-64,Prefer not to say,South West
+CL00262,26-40,,Yorkshire
+CL00263,26-40,Male,London
+CL00264,65-79,Prefer not to say,London
+CL00265,18-25,Male,Midlands
+CL00266,65-79,Female,North West
+CL00267,26-40,,North West
+CL00268,26-40,,London
+CL00269,41-64,,North West
+CL00270,65-79,Male,London
+CL00271,41-64,Female,South East
+CL00272,65-79,Male,North West
+CL00273,26-40,Male,Midlands
+CL00274,26-40,Prefer not to say, london
+CL00275,41-64,Female,Yorkshire
+CL00276,65-79,Male,South East
+CL00277,65-79,,South West
+CL00278,18-25,Male,Midlands
+CL00279,18-25,Male,London
+CL00280,80+,Male,Midlands
+CL00281,18-25,Female,South East
+CL00282,65-79,,South West
+CL00283,41-64,Female,London
+CL00284,26-40,Prefer not to say,South East
+CL00285,26-40,,London
+CL00286,41-64,, london
+CL00287,41-64,Prefer not to say,Midlands
+CL00288,26-40,Female,London
+CL00289,18-25,Prefer not to say,London
+CL00290,41-64,,London
+CL00291,80+,Male,Midlands
+CL00292,41-64,Prefer not to say, london
+CL00293,65-79,Female,London
+CL00294,65-79,Male,North West
+CL00295,80+,,South East
+CL00296,41-64,Prefer not to say,South West
+CL00297,65-79,Female,South West
+CL00298,65-79,Male, london
+CL00299,65-79,Female,Midlands
+CL00300,18-25,,London
+CL00301,18-25,Prefer not to say,South East
+CL00302,18-25,Prefer not to say,North West
+CL00303,41-64,Prefer not to say,Yorkshire
+CL00304,18-25,Prefer not to say,South West
+CL00305,41-64,Prefer not to say,North West
+CL00306,18-25,Female,London
+CL00307,26-40,Female,Midlands
+CL00308,65-79,, london
+CL00309,41-64,, london
+CL00310,65-79,Male,Midlands
+CL00311,26-40,Female, london
+CL00312,41-64,Male,Yorkshire
+CL00313,26-40,Prefer not to say, london
+CL00314,41-64,,North West
+CL00315,80+,Female,Yorkshire
+CL00316,26-40,, london
+CL00317,26-40,Male,Midlands
+CL00318,18-25,Female,Midlands
+CL00319,80+,Prefer not to say,South East
+CL00320,65-79,Female,London
+CL00321,41-64,Female,South East
+CL00322,18-25,,Midlands
+CL00323,65-79,Male,South East
+CL00324,26-40,,Midlands
+CL00325,80+,Male,South West
+CL00326,80+,Female, london
+CL00327,41-64,Prefer not to say,North West
+CL00328,80+,Prefer not to say,North West
+CL00329,41-64,Prefer not to say,South East
+CL00330,65-79,Male,South East
+CL00331,26-40,Male,South East
+CL00332,41-64,Male,North West
+CL00333,18-25,,North West
+CL00334,26-40,Male,South West
+CL00335,18-25,,London
+CL00336,18-25,Female,Midlands
+CL00337,26-40,,North West
+CL00338,18-25,Prefer not to say,South East
+CL00339,18-25,Female,South East
+CL00340,80+,Male,London
+CL00341,41-64,Male,Midlands
+CL00342,80+,Prefer not to say, london
+CL00343,18-25,Female,South West
+CL00344,80+,Prefer not to say,South East
+CL00345,18-25,Prefer not to say,North West
+CL00346,26-40,Female,South East
+CL00347,41-64,Female,Yorkshire
+CL00348,26-40,Female, london
+CL00349,41-64,,South West
+CL00350,41-64,Male,Yorkshire
+CL00351,41-64,Female,South East
+CL00352,18-25,,Yorkshire
+CL00353,65-79,Female,Midlands
+CL00354,18-25,,South West
+CL00355,80+,Male,South West
+CL00356,80+,Female,South West
+CL00357,26-40,,South West
+CL00358,41-64,,North West
+CL00359,41-64,,London
+CL00360,41-64,Prefer not to say,Midlands
+CL00361,65-79,Female, london
+CL00362,41-64,Male,Midlands
+CL00363,65-79,Male,London
+CL00364,65-79,Male,Midlands
+CL00365,18-25,Female,Midlands
+CL00366,80+,Prefer not to say,Midlands
+CL00367,26-40,Male,London
+CL00368,18-25,Male,South West
+CL00369,65-79,Female,Yorkshire
+CL00370,80+,Prefer not to say,South West
+CL00371,80+,Male,South East
+CL00372,41-64,Prefer not to say,South East
+CL00373,80+,Male,London
+CL00374,18-25,,Midlands
+CL00375,26-40,Prefer not to say,South East
+CL00376,18-25,,North West
+CL00377,18-25,,London
+CL00378,80+,Male,South West
+CL00379,26-40,,Yorkshire
+CL00380,26-40,,South East
+CL00381,80+,Male,London
+CL00382,65-79,Male,Midlands
+CL00383,41-64,Female,South East
+CL00384,26-40,Male,London
+CL00385,80+,Female,South West
+CL00386,41-64,Female,Midlands
+CL00387,80+,,Yorkshire
+CL00388,41-64,,North West
+CL00389,80+,Male,Midlands
+CL00390,65-79,Prefer not to say,Midlands
+CL00391,80+,,South East
+CL00392,18-25,Female,Yorkshire
+CL00393,65-79,,South East
+CL00394,65-79,, london
+CL00395,26-40,,Midlands
+CL00396,18-25,Female,South East
+CL00397,41-64,,North West
+CL00398,18-25,,Yorkshire
+CL00399,80+,Female,London
+CL00400,26-40,Female,South West
+CL00401,41-64,Female,London
+CL00402,80+,,South West
+CL00403,26-40,Female, london
+CL00404,18-25,Female,South East
+CL00405,26-40,,North West
+CL00406,26-40,Male,London
+CL00407,41-64,Prefer not to say,South East
+CL00408,41-64,Prefer not to say, london
+CL00409,65-79,Male,North West
+CL00410,80+,,South East
+CL00411,80+,Prefer not to say,Yorkshire
+CL00412,80+,Male,North West
+CL00413,41-64,Female,South East
+CL00414,26-40,,South East
+CL00415,41-64,Prefer not to say,Midlands
+CL00416,26-40,Prefer not to say,London
+CL00417,80+,Female,South West
+CL00418,41-64,,Yorkshire
+CL00419,80+,Female,North West
+CL00420,80+,,South West
+CL00421,41-64,Prefer not to say,Midlands
+CL00422,41-64,Male,North West
+CL00423,41-64,Female,Midlands
+CL00424,26-40,Male,Yorkshire
+CL00425,18-25,Prefer not to say, london
+CL00426,80+,Prefer not to say,North West
+CL00427,80+,Prefer not to say,South West
+CL00428,18-25,Female,South East
+CL00429,26-40,Prefer not to say,Yorkshire
+CL00430,65-79,,Yorkshire
+CL00431,41-64,Female,South East
+CL00432,65-79,Male,Yorkshire
+CL00433,18-25,Female,London
+CL00434,18-25,Prefer not to say,North West
+CL00435,18-25,Prefer not to say,Yorkshire
+CL00436,26-40,,Yorkshire
+CL00437,41-64,Male,South East
+CL00438,41-64,,South East
+CL00439,26-40,Female, london
+CL00440,26-40,Male,Midlands
+CL00441,18-25,Female,South West
+CL00442,26-40,Prefer not to say,Midlands
+CL00443,41-64,Female,London
+CL00444,80+,Prefer not to say,Yorkshire
+CL00445,80+,,Yorkshire
+CL00446,80+,,South East
+CL00447,26-40,Female,London
+CL00448,18-25,Female,Midlands
+CL00449,26-40,Male,South East
+CL00450,18-25,Female,London
+CL00451,80+,Male,South East
+CL00452,65-79,Male,Yorkshire
+CL00453,80+,, london
+CL00454,80+,Male,Yorkshire
+CL00455,41-64,Female,North West
+CL00456,18-25,,South West
+CL00457,80+,Female,Midlands
+CL00458,65-79,,London
+CL00459,65-79,Male,South East
+CL00460,18-25,Prefer not to say,South East
+CL00461,18-25,Female,North West
+CL00462,41-64,Female,North West
+CL00463,80+,,South West
+CL00464,80+,Prefer not to say,North West
+CL00465,26-40,Female,Yorkshire
+CL00466,18-25,Male,North West
+CL00467,26-40,Male,South East
+CL00468,41-64,Male,Midlands
+CL00469,41-64,Male,Midlands
+CL00470,80+,,Midlands
+CL00471,80+,Female, london
+CL00472,18-25,,South West
+CL00473,26-40,Prefer not to say, london
+CL00474,26-40,,Yorkshire
+CL00475,80+,Female,Yorkshire
+CL00476,26-40,Male,London
+CL00477,18-25,Female,London
+CL00478,80+,Male,North West
+CL00479,26-40,Female,London
+CL00480,18-25,Male,South West
+CL00481,18-25,Female,South West
+CL00482,18-25,Female, london
+CL00483,80+,Prefer not to say,South East
+CL00484,80+,Female, london
+CL00485,65-79,Female,South East
+CL00486,26-40,Male,London
+CL00487,18-25,Female, london
+CL00488,18-25,Prefer not to say,Midlands
+CL00489,18-25,Male,London
+CL00490,26-40,Prefer not to say,North West
+CL00491,41-64,,North West
+CL00492,18-25,Prefer not to say,North West
+CL00493,41-64,Female,South West
+CL00494,41-64,Prefer not to say, london
+CL00495,80+,, london
+CL00496,41-64,Female, london
+CL00497,65-79,Female,Midlands
+CL00498,80+,Female,North West
+CL00499,65-79,Female,Yorkshire
+CL00500,80+,Male,South West
+CL00501,18-25,Prefer not to say,South East
+CL00502,65-79,Female,Yorkshire
+CL00503,26-40,Prefer not to say, london
+CL00504,18-25,Female,North West
+CL00505,65-79,Female,Midlands
+CL00506,26-40,,Yorkshire
+CL00507,41-64,Prefer not to say,Yorkshire
+CL00508,26-40,Prefer not to say, london
+CL00509,26-40,Male,Midlands
+CL00510,26-40,Female,South West
+CL00511,18-25,, london
+CL00512,80+,Female,South West
+CL00513,41-64,Prefer not to say,London
+CL00514,65-79,,South West
+CL00515,18-25,,South West
+CL00516,18-25,Prefer not to say,South East
+CL00517,41-64,Prefer not to say,Midlands
+CL00518,80+,Male,Midlands
+CL00519,26-40,,South East
+CL00520,80+,Female,North West
+CL00521,80+,Prefer not to say,Yorkshire
+CL00522,26-40,,South West
+CL00523,80+,Prefer not to say,South East
+CL00524,65-79,,South West
+CL00525,41-64,Male,South East
+CL00526,41-64,,South West
+CL00527,26-40,Male,North West
+CL00528,41-64,Male,South West
+CL00529,26-40,Male,South West
+CL00530,41-64,Prefer not to say,South East
+CL00531,26-40,Prefer not to say,South East
+CL00532,41-64,Female,South East
+CL00533,18-25,Male,Midlands
+CL00534,26-40,Male, london
+CL00535,41-64,Prefer not to say,Midlands
+CL00536,41-64,Male,London
+CL00537,18-25,Prefer not to say,South East
+CL00538,65-79,,London
+CL00539,18-25,, london
+CL00540,65-79,Male,Yorkshire
+CL00541,41-64,,London
+CL00542,26-40,Prefer not to say,Yorkshire
+CL00543,65-79,Female,South West
+CL00544,26-40,,South West
+CL00545,80+,, london
+CL00546,26-40,Male,South West
+CL00547,26-40,Female,Midlands
+CL00548,65-79,Prefer not to say,North West
+CL00549,18-25,,South East
+CL00550,65-79,Male,North West
+CL00551,65-79,,Midlands
+CL00552,18-25,,Yorkshire
+CL00553,26-40,Prefer not to say, london
+CL00554,18-25,, london
+CL00555,65-79,Female,London
+CL00556,41-64,Male,South East
+CL00557,26-40,Prefer not to say,London
+CL00558,80+,,Yorkshire
+CL00559,26-40,,Yorkshire
+CL00560,18-25,Prefer not to say,Yorkshire
+CL00561,41-64,,South West
+CL00562,65-79,Male,South West
+CL00563,26-40,,Yorkshire
+CL00564,18-25,Prefer not to say,South West
+CL00565,18-25,Prefer not to say,North West
+CL00566,65-79,,London
+CL00567,18-25,Female,Midlands
+CL00568,65-79,Prefer not to say,Yorkshire
+CL00569,41-64,Female,South East
+CL00570,41-64,,Yorkshire
+CL00571,26-40,,Midlands
+CL00572,26-40,Male,South East
+CL00573,18-25,Male,Midlands
+CL00574,80+,Male, london
+CL00575,26-40,Prefer not to say,South West
+CL00576,65-79,,North West
+CL00577,80+,Male, london
+CL00578,65-79,Prefer not to say, london
+CL00579,26-40,Prefer not to say,South West
+CL00580,65-79,Prefer not to say,Midlands
+CL00581,26-40,,London
+CL00582,41-64,Prefer not to say,South East
+CL00583,41-64,Prefer not to say,Midlands
+CL00584,65-79,,Yorkshire
+CL00585,18-25,Prefer not to say,South East
+CL00586,41-64,,London
+CL00587,18-25,Prefer not to say, london
+CL00588,26-40,Prefer not to say,South West
+CL00589,80+,Female,South West
+CL00590,18-25,Male,London
+CL00591,41-64,Prefer not to say,Yorkshire
+CL00592,18-25,Male, london
+CL00593,26-40,Male, london
+CL00594,65-79,Prefer not to say, london
+CL00595,26-40,Male,Midlands
+CL00596,80+,Male,Yorkshire
+CL00597,80+,Female,South West
+CL00598,80+,Prefer not to say,South East
+CL00599,65-79,Male,Yorkshire
+CL00600,18-25,,South West
+CL00601,18-25,Female,North West
+CL00602,65-79,Male, london
+CL00603,26-40,,Midlands
+CL00604,80+,Female,Midlands
+CL00605,65-79,Male,South West
+CL00606,65-79,Male,Midlands
+CL00607,26-40,Female,South East
+CL00608,41-64,,South West
+CL00609,80+,,South West
+CL00610,41-64,,North West
+CL00611,65-79,,South West
+CL00612,18-25,Male,South West
+CL00613,41-64,Female,London
+CL00614,80+,Female,South West
+CL00615,41-64,Female,Yorkshire
+CL00616,65-79,, london
+CL00617,26-40,Female,South East
+CL00618,65-79,Male,North West
+CL00619,18-25,Prefer not to say,North West
+CL00620,65-79,Male,North West
+CL00621,65-79,Prefer not to say,Midlands
+CL00622,41-64,Female, london
+CL00623,41-64,Prefer not to say,North West
+CL00624,65-79,,North West
+CL00625,80+,Prefer not to say, london
+CL00626,80+,Prefer not to say,South East
+CL00627,65-79,Female,North West
+CL00628,26-40,Prefer not to say,South West
+CL00629,41-64,Male,Yorkshire
+CL00630,18-25,Female,Midlands
+CL00631,80+,,Yorkshire
+CL00632,80+,Female,Midlands
+CL00633,41-64,Female,London
+CL00634,18-25,Male, london
+CL00635,65-79,Female, london
+CL00636,80+,,Yorkshire
+CL00637,26-40,Female,South East
+CL00638,18-25,,South West
+CL00639,26-40,Female,South West
+CL00640,26-40,Female,Midlands
+CL00641,18-25,Female,North West
+CL00642,26-40,Prefer not to say,Yorkshire
+CL00643,41-64,Prefer not to say,South East
+CL00644,65-79,Female,North West
+CL00645,18-25,,Yorkshire
+CL00646,80+,Female,Midlands
+CL00647,80+,Female, london
+CL00648,18-25,,Yorkshire
+CL00649,65-79,,London
+CL00650,18-25,,Yorkshire
+CL00651,80+,Male,Midlands
+CL00652,65-79,Female,London
+CL00653,65-79,Male,South East
+CL00654,18-25,,London
+CL00655,18-25,Female, london
+CL00656,18-25,Male, london
+CL00657,18-25,Male,Midlands
+CL00658,18-25,Prefer not to say,South West
+CL00659,80+,Male,Midlands
+CL00660,26-40,Female,North West
+CL00661,26-40,Female,North West
+CL00662,80+,,Midlands
+CL00663,41-64,Female,South West
+CL00664,18-25,Female,London
+CL00665,18-25,Female,Midlands
+CL00666,41-64,Prefer not to say,South West
+CL00667,80+,Male, london
+CL00668,65-79,Female,North West
+CL00669,41-64,,Midlands
+CL00670,26-40,Male, london
+CL00671,18-25,Prefer not to say,South West
+CL00672,26-40,,Midlands
+CL00673,65-79,,North West
+CL00674,80+,Prefer not to say,North West
+CL00675,41-64,Female,Yorkshire
+CL00676,80+,Prefer not to say, london
+CL00677,80+,Female, london
+CL00678,26-40,Prefer not to say,Yorkshire
+CL00679,65-79,Male,Midlands
+CL00680,65-79,,Yorkshire
+CL00681,26-40,,North West
+CL00682,18-25,Prefer not to say,North West
+CL00683,41-64,,South East
+CL00684,80+,Female,North West
+CL00685,26-40,Male,North West
+CL00686,80+,,North West
+CL00687,80+,Female,Yorkshire
+CL00688,80+,, london
+CL00689,65-79,Male, london
+CL00690,26-40,Prefer not to say,Yorkshire
+CL00691,18-25,,Midlands
+CL00692,26-40,Prefer not to say,Yorkshire
+CL00693,18-25,,Midlands
+CL00694,80+,Female,Yorkshire
+CL00695,41-64,Female,South East
+CL00696,65-79,Prefer not to say, london
+CL00697,80+,Prefer not to say,Midlands
+CL00698,80+,Male,South East
+CL00699,26-40,Male,London
+CL00700,26-40,Prefer not to say,North West
+CL00701,80+,Prefer not to say,Midlands
+CL00702,80+,Male,South East
+CL00703,18-25,,North West
+CL00704,18-25,Prefer not to say,South West
+CL00705,65-79,Female,South East
+CL00706,41-64,Female,North West
+CL00707,41-64,Female,London
+CL00708,18-25,Male, london
+CL00709,80+,,Yorkshire
+CL00710,80+,Male,North West
+CL00711,41-64,,London
+CL00712,65-79,Male,North West
+CL00713,18-25,Prefer not to say,South East
+CL00714,26-40,,London
+CL00715,18-25,Female,London
+CL00716,80+,Prefer not to say, london
+CL00717,65-79,, london
+CL00718,18-25,,London
+CL00719,18-25,Prefer not to say,North West
+CL00720,80+,Male,South West
+CL00721,18-25,,South East
+CL00722,65-79,Male,North West
+CL00723,26-40,Male,South East
+CL00724,18-25,Prefer not to say,North West
+CL00725,18-25,Female, london
+CL00726,18-25,Prefer not to say, london
+CL00727,80+,,London
+CL00728,18-25,Male,North West
+CL00729,18-25,Male,South West
+CL00730,41-64,, london
+CL00731,18-25,,North West
+CL00732,41-64,Prefer not to say,Midlands
+CL00733,18-25,Prefer not to say,Midlands
+CL00734,65-79,Male,Midlands
+CL00735,26-40,Male,South West
+CL00736,18-25,,South West
+CL00737,26-40,Female,South East
+CL00738,26-40,Female,Yorkshire
+CL00739,41-64,Male, london
+CL00740,65-79,Female,Midlands
+CL00741,18-25,Female,Midlands
+CL00742,41-64,Prefer not to say, london
+CL00743,26-40,,London
+CL00744,41-64,Male,North West
+CL00745,26-40,Female,South East
+CL00746,65-79,Male,Midlands
+CL00747,26-40,Prefer not to say,Midlands
+CL00748,65-79,Male,South East
+CL00749,18-25,Prefer not to say,Yorkshire
+CL00750,41-64,Prefer not to say, london
+CL00751,26-40,Prefer not to say,Midlands
+CL00752,18-25,Prefer not to say,Midlands
+CL00753,65-79,Female,South East
+CL00754,80+,Female,South West
+CL00755,26-40,, london
+CL00756,41-64,Female,North West
+CL00757,26-40,Prefer not to say,Midlands
+CL00758,41-64,Male,South East
+CL00759,18-25,,North West
+CL00760,65-79,Male,London
+CL00761,41-64,Male,South West
+CL00762,18-25,, london
+CL00763,80+,Prefer not to say,Yorkshire
+CL00764,26-40,,London
+CL00765,80+,Prefer not to say,South East
+CL00766,41-64,,London
+CL00767,65-79,Male,North West
+CL00768,80+,Male,South East
+CL00769,26-40,Male,South West
+CL00770,26-40,Male,Yorkshire
+CL00771,18-25,Female,Yorkshire
+CL00772,65-79,Prefer not to say,South East
+CL00773,26-40,Male,Yorkshire
+CL00774,26-40,Prefer not to say,South East
+CL00775,18-25,Female,South West
+CL00776,80+,, london
+CL00777,18-25,Prefer not to say,North West
+CL00778,41-64,,London
+CL00779,18-25,, london
+CL00780,65-79,Male, london
+CL00781,41-64,Male,South East
+CL00782,80+,Prefer not to say,London
+CL00783,26-40,Prefer not to say,Yorkshire
+CL00784,80+,Female,North West
+CL00785,80+,,Yorkshire
+CL00786,18-25,Female,North West
+CL00787,26-40,Prefer not to say, london
+CL00788,65-79,Female,North West
+CL00789,18-25,,Midlands
+CL00790,80+,Female,Yorkshire
+CL00791,80+,Male,London
+CL00792,26-40,Female,South East
+CL00793,80+,Male,South East
+CL00794,18-25,Prefer not to say,North West
+CL00795,80+,Female,London
+CL00796,18-25,Male,North West
+CL00797,18-25,,Yorkshire
+CL00798,26-40,,London
+CL00799,41-64,Female,South West
+CL00800,26-40,Female,North West
+CL00801,18-25,,Midlands
+CL00802,80+,Prefer not to say,London
+CL00803,18-25,Female,Midlands
+CL00804,26-40,Male, london
+CL00805,26-40,Male,South West
+CL00806,80+,,South West
+CL00807,65-79,Male, london
+CL00808,18-25,,South West
+CL00809,65-79,Female,Midlands
+CL00810,18-25,Prefer not to say,North West
+CL00811,65-79,Male, london
+CL00812,41-64,, london
+CL00813,80+,Prefer not to say, london
+CL00814,65-79,Female,North West
+CL00815,80+,Male,South West
+CL00816,41-64,Male, london
+CL00817,65-79,Female,North West
+CL00818,18-25,Male,London
+CL00819,41-64,,South East
+CL00820,80+,Female,South East
+CL00821,26-40,,Midlands
+CL00822,65-79,Female, london
+CL00823,18-25,Female, london
+CL00824,80+,Prefer not to say,South West
+CL00825,80+,Prefer not to say,South West
+CL00826,80+,Female,Yorkshire
+CL00827,18-25,Prefer not to say,London
+CL00828,80+,Female,Midlands
+CL00829,26-40,Female,North West
+CL00830,18-25,Prefer not to say,North West
+CL00831,26-40,Female,London
+CL00832,80+,Prefer not to say,London
+CL00833,65-79,Male,Midlands
+CL00834,18-25,Male,North West
+CL00835,65-79,Prefer not to say,North West
+CL00836,26-40,Female,South West
+CL00837,80+,Prefer not to say, london
+CL00838,65-79,Male,South West
+CL00839,65-79,Male,Yorkshire
+CL00840,41-64,,Yorkshire
+CL00841,41-64,,Midlands
+CL00842,41-64,Female,South East
+CL00843,41-64,Male,South East
+CL00844,80+,,Yorkshire
+CL00845,65-79,Female,North West
+CL00846,26-40,Male,North West
+CL00847,80+,Prefer not to say,Midlands
+CL00848,41-64,Prefer not to say,South East
+CL00849,41-64,Female, london
+CL00850,18-25,Male,Yorkshire
+CL00851,18-25,Prefer not to say,Midlands
+CL00852,18-25,, london
+CL00853,65-79,Prefer not to say,South West
+CL00854,18-25,Male,South West
+CL00855,26-40,,North West
+CL00856,41-64,Male,South West
+CL00857,26-40,Prefer not to say, london
+CL00858,80+,Female,South West
+CL00859,65-79,Prefer not to say, london
+CL00860,26-40,, london
+CL00861,18-25,Female,Midlands
+CL00862,80+,Female,Midlands
+CL00863,65-79,Male,Midlands
+CL00864,41-64,Female,Midlands
+CL00865,65-79,,North West
+CL00866,41-64,Prefer not to say,North West
+CL00867,65-79,,South West
+CL00868,41-64,Female, london
+CL00869,65-79,,Midlands
+CL00870,41-64,Male,Yorkshire
+CL00871,41-64,Male,Midlands
+CL00872,80+,,Yorkshire
+CL00873,26-40,Female, london
+CL00874,41-64,Prefer not to say, london
+CL00875,80+,Male,North West
+CL00876,26-40,,London
+CL00877,18-25,Female,North West
+CL00878,80+,,North West
+CL00879,80+,Prefer not to say,Yorkshire
+CL00880,80+,,Yorkshire
+CL00881,80+,,Midlands
+CL00882,65-79,Prefer not to say,London
+CL00883,80+,Prefer not to say,Midlands
+CL00884,18-25,Female,Yorkshire
+CL00885,26-40,Female,Midlands
+CL00886,41-64,,South West
+CL00887,80+,Male,South East
+CL00888,65-79,,Midlands
+CL00889,65-79,Prefer not to say,South West
+CL00890,80+,Female,South East
+CL00891,41-64,Prefer not to say,North West
+CL00892,18-25,Prefer not to say,Yorkshire
+CL00893,26-40,Female,South West
+CL00894,41-64,Prefer not to say, london
+CL00895,80+,,South West
+CL00896,26-40,Prefer not to say, london
+CL00897,80+,Male,Yorkshire
+CL00898,26-40,,South East
+CL00899,18-25,Female,North West
+CL00900,80+,Female,South West
+CL00901,65-79,Female, london
+CL00902,18-25,Prefer not to say,South West
+CL00903,80+,Female,North West
+CL00904,65-79,Female,Yorkshire
+CL00905,18-25,Female,South East
+CL00906,26-40,, london
+CL00907,80+,Prefer not to say, london
+CL00908,80+,Male,Yorkshire
+CL00909,26-40,,Yorkshire
+CL00910,18-25,Male,South East
+CL00911,80+,Female,London
+CL00912,18-25,Female,South East
+CL00913,80+,, london
+CL00914,65-79,, london
+CL00915,18-25,Female,South West
+CL00916,80+,Prefer not to say,South East
+CL00917,26-40,Prefer not to say,North West
+CL00918,26-40,Female,North West
+CL00919,18-25,Female,North West
+CL00920,26-40,,Yorkshire
+CL00921,65-79,Female,London
+CL00922,26-40,,Yorkshire
+CL00923,18-25,,London
+CL00924,80+,Male,South East
+CL00925,26-40,Female,South East
+CL00926,80+,Male,North West
+CL00927,18-25,,North West
+CL00928,65-79,Prefer not to say,Midlands
+CL00929,18-25,Male,South West
+CL00930,65-79,Male,Midlands
+CL00931,41-64,,South West
+CL00932,65-79,Female, london
+CL00933,26-40,Female,South East
+CL00934,26-40,Prefer not to say,Midlands
+CL00935,26-40,Female,North West
+CL00936,65-79,Prefer not to say,London
+CL00937,41-64,,North West
+CL00938,65-79,Female,London
+CL00939,65-79,Prefer not to say,Yorkshire
+CL00940,26-40,,South East
+CL00941,65-79,Prefer not to say,North West
+CL00942,26-40,,London
+CL00943,41-64,Female,North West
+CL00944,26-40,Male,South West
+CL00945,26-40,Female,South East
+CL00946,41-64,Male,Yorkshire
+CL00947,65-79,, london
+CL00948,26-40,Male,North West
+CL00949,41-64,Male,South West
+CL00950,65-79,,South West
+CL00951,80+,Male,North West
+CL00952,65-79,Male,South East
+CL00953,65-79,Male,South West
+CL00954,41-64,,Yorkshire
+CL00955,41-64,Male,Midlands
+CL00956,80+,Male,South East
+CL00957,18-25,Female,Yorkshire
+CL00958,41-64,,London
+CL00959,80+,Male,North West
+CL00960,18-25,,South West
+CL00961,18-25,Male, london
+CL00962,26-40,Prefer not to say,South East
+CL00963,18-25,Female,Yorkshire
+CL00964,41-64,Prefer not to say,South East
+CL00965,18-25,Prefer not to say,London
+CL00966,26-40,Prefer not to say,South East
+CL00967,65-79,Prefer not to say,North West
+CL00968,65-79,, london
+CL00969,26-40,Prefer not to say,South East
+CL00970,18-25,Prefer not to say,South West
+CL00971,41-64,,London
+CL00972,65-79,Male, london
+CL00973,65-79,Prefer not to say,South West
+CL00974,18-25,Male,North West
+CL00975,18-25,Prefer not to say,Yorkshire
+CL00976,26-40,Female,Midlands
+CL00977,18-25,Male,Midlands
+CL00978,26-40,Prefer not to say,South East
+CL00979,65-79,Female,Yorkshire
+CL00980,41-64,Male,Yorkshire
+CL00981,26-40,,South West
+CL00982,80+,Prefer not to say,Midlands
+CL00983,80+,Prefer not to say,London
+CL00984,18-25,Prefer not to say,London
+CL00985,80+,Female,South East
+CL00986,18-25,Female, london
+CL00987,41-64,Male, london
+CL00988,41-64,Female,Midlands
+CL00989,65-79,Male,North West
+CL00990,80+,Female,North West
+CL00991,65-79,,North West
+CL00992,80+,,Yorkshire
+CL00993,18-25,Male,Midlands
+CL00994,80+,Male,Midlands
+CL00995,26-40,Female,South West
+CL00996,80+,Prefer not to say,South East
+CL00997,80+,Male, london
+CL00998,26-40,Prefer not to say,South East
+CL00999,18-25,Male,North West
+CL01000,41-64,,London
+CL01001,26-40,Prefer not to say,South East
+CL01002,26-40,,South West
+CL01003,65-79,Male,South West
+CL01004,26-40,Female,Yorkshire
+CL01005,65-79,Male,South West
+CL01006,41-64,Prefer not to say,South East
+CL01007,26-40,Male,North West
+CL01008,18-25,, london
+CL01009,26-40,Male,Yorkshire
+CL01010,65-79,, london
+CL01011,26-40,Female,South West
+CL01012,41-64,Female,North West
+CL01013,65-79,Male,London
+CL01014,18-25,Prefer not to say,North West
+CL01015,26-40,Female,South West
+CL01016,41-64,,London
+CL01017,26-40,Prefer not to say,Midlands
+CL01018,65-79,Prefer not to say,North West
+CL01019,26-40,Female,London
+CL01020,18-25,, london
+CL01021,65-79,Female,South West
+CL01022,41-64,Prefer not to say,London
+CL01023,65-79,,Midlands
+CL01024,26-40,Prefer not to say,London
+CL01025,41-64,Female,South West
+CL01026,41-64,Prefer not to say,South West
+CL01027,26-40,Female,South East
+CL01028,18-25,Female, london
+CL01029,65-79,Male,North West
+CL01030,41-64,Male,South West
+CL01031,80+,Male,London
+CL01032,41-64,Prefer not to say,Midlands
+CL01033,26-40,Prefer not to say,North West
+CL01034,26-40,Prefer not to say,South East
+CL01035,80+,Prefer not to say, london
+CL01036,41-64,Male,London
+CL01037,18-25,Female,Yorkshire
+CL01038,65-79,Female,South East
+CL01039,65-79,,Midlands
+CL01040,26-40,Prefer not to say,Yorkshire
+CL01041,80+,Female,South East
+CL01042,26-40,Male,South East
+CL01043,65-79,,London
+CL01044,18-25,,Midlands
+CL01045,26-40,Male,South West
+CL01046,41-64,Female,London
+CL01047,80+,,South East
+CL01048,41-64,Female,South West
+CL01049,18-25,,North West
+CL01050,18-25,,London
+CL01051,26-40,Male,Midlands
+CL01052,41-64,Female,Midlands
+CL01053,80+,Prefer not to say,Yorkshire
+CL01054,26-40,,London
+CL01055,80+,Prefer not to say,Yorkshire
+CL01056,65-79,,Yorkshire
+CL01057,26-40,,Yorkshire
+CL01058,80+,Female, london
+CL01059,18-25,Prefer not to say,Yorkshire
+CL01060,41-64,,North West
+CL01061,65-79,Male,North West
+CL01062,41-64,Female, london
+CL01063,26-40,Male,South West
+CL01064,65-79,Female,South East
+CL01065,80+,Prefer not to say,Yorkshire
+CL01066,80+,,North West
+CL01067,80+,Male,Yorkshire
+CL01068,65-79,,North West
+CL01069,18-25,Male,South East
+CL01070,26-40,Female,South East
+CL01071,41-64,Female,South East
+CL01072,80+,Prefer not to say,South West
+CL01073,65-79,Male,Yorkshire
+CL01074,65-79,Male,Yorkshire
+CL01075,80+,Female,South West
+CL01076,80+,Female, london
+CL01077,65-79,Female, london
+CL01078,65-79,Male, london
+CL01079,80+,Female,South West
+CL01080,80+,Female,Midlands
+CL01081,65-79,Male,South East
+CL01082,80+,, london
+CL01083,18-25,Male,North West
+CL01084,80+,Female,Midlands
+CL01085,26-40,Female,North West
+CL01086,18-25,Female,South West
+CL01087,80+,Male,Midlands
+CL01088,41-64,Female,South West
+CL01089,26-40,,London
+CL01090,80+,Male,Yorkshire
+CL01091,18-25,Prefer not to say,South East
+CL01092,41-64,Prefer not to say, london
+CL01093,18-25,Prefer not to say,London
+CL01094,26-40,Prefer not to say,Yorkshire
+CL01095,80+,Prefer not to say,South West
+CL01096,65-79,Female, london
+CL01097,80+,Prefer not to say,London
+CL01098,41-64,Prefer not to say, london
+CL01099,80+,Female,London
+CL01100,26-40,Prefer not to say,North West
+CL01101,26-40,,London
+CL01102,80+,,London
+CL01103,18-25,,London
+CL01104,18-25,Prefer not to say,South East
+CL01105,26-40,Prefer not to say, london
+CL01106,65-79,Male,Yorkshire
+CL01107,41-64,Prefer not to say,Midlands
+CL01108,18-25,Female,North West
+CL01109,26-40,,Yorkshire
+CL01110,65-79,Female, london
+CL01111,18-25,Female,South East
+CL01112,80+,, london
+CL01113,65-79,Male,South West
+CL01114,65-79,,South East
+CL01115,80+,Female,North West
+CL01116,41-64,Male,North West
+CL01117,26-40,Female,South East
+CL01118,26-40,Prefer not to say,South West
+CL01119,65-79,Prefer not to say,Yorkshire
+CL01120,65-79,,North West
+CL01121,41-64,Female,North West
+CL01122,80+,,North West
+CL01123,26-40,Female,South East
+CL01124,65-79,Female,South West
+CL01125,26-40,Male,North West
+CL01126,65-79,Prefer not to say,London
+CL01127,80+,Prefer not to say,North West
+CL01128,80+,Male,South West
+CL01129,18-25,Female, london
+CL01130,26-40,,South West
+CL01131,80+,Female,North West
+CL01132,41-64,Male, london
+CL01133,26-40,Female,North West
+CL01134,41-64,Prefer not to say,Yorkshire
+CL01135,26-40,Prefer not to say, london
+CL01136,80+,,North West
+CL01137,18-25,Prefer not to say,South West
+CL01138,41-64,,Yorkshire
+CL01139,41-64,Male, london
+CL01140,26-40,Prefer not to say,South East
+CL01141,26-40,Male,London
+CL01142,65-79,,Midlands
+CL01143,65-79,Prefer not to say,South East
+CL01144,80+,Female,South East
+CL01145,41-64,Prefer not to say,North West
+CL01146,80+,Prefer not to say,London
+CL01147,26-40,Female,Yorkshire
+CL01148,26-40,Prefer not to say,Yorkshire
+CL01149,41-64,,North West
+CL01150,65-79,Female, london
+CL01151,65-79,Prefer not to say,South East
+CL01152,41-64,Prefer not to say,Yorkshire
+CL01153,18-25,Male,South West
+CL01154,41-64,Male,South West
+CL01155,18-25,Male,London
+CL01156,65-79,,South East
+CL01157,80+,Prefer not to say, london
+CL01158,80+,Female,South East
+CL01159,26-40,Female,South East
+CL01160,80+,Female,London
+CL01161,18-25,Prefer not to say,South West
+CL01162,26-40,Female,South East
+CL01163,41-64,Female,South West
+CL01164,41-64,Female,South East
+CL01165,41-64,Prefer not to say, london
+CL01166,18-25,,Midlands
+CL01167,80+,Prefer not to say,South East
+CL01168,18-25,, london
+CL01169,18-25,Female,South West
+CL01170,80+,Prefer not to say, london
+CL01171,65-79,,North West
+CL01172,65-79,Female,London
+CL01173,41-64,Prefer not to say,London
+CL01174,65-79,Prefer not to say,South East
+CL01175,18-25,Female,South East
+CL01176,26-40,Male,Yorkshire
+CL01177,18-25,Prefer not to say, london
+CL01178,41-64,,North West
+CL01179,80+,Male,South West
+CL01180,80+,Prefer not to say,South East
+CL01181,80+,Prefer not to say, london
+CL01182,65-79,Female, london
+CL01183,41-64,,Yorkshire
+CL01184,41-64,Prefer not to say,Yorkshire
+CL01185,80+,Prefer not to say,South East
+CL01186,41-64,Female,Yorkshire
+CL01187,65-79,Female,South West
+CL01188,41-64,Male,South West
+CL01189,26-40,, london
+CL01190,18-25,Female,Yorkshire
+CL01191,26-40,Female,London
+CL01192,80+,Male,Yorkshire
+CL01193,26-40,Prefer not to say,Yorkshire
+CL01194,41-64,Male,South East
+CL01195,26-40,Female,North West
+CL01196,26-40,, london
+CL01197,65-79,Male,South West
+CL01198,41-64,,Midlands
+CL01199,26-40,Prefer not to say, london
+CL01200,18-25,Female,South West
+CL01201,18-25,Female, london
+CL01202,65-79,Prefer not to say,London
+CL01203,26-40,,Midlands
+CL01204,65-79,Male,London
+CL01205,41-64,Female,North West
+CL01206,65-79,Male,South East
+CL01207,41-64,Male,North West
+CL01208,65-79,Prefer not to say,North West
+CL01209,65-79,Male,Yorkshire
+CL01210,26-40,, london
+CL01211,41-64,Male, london
+CL01212,41-64,Prefer not to say,London
+CL01213,41-64,Female,Midlands
+CL01214,26-40,Male,North West
+CL01215,80+,,South East
+CL01216,80+,Female, london
+CL01217,26-40,Prefer not to say,London
+CL01218,65-79,Male,Midlands
+CL01219,26-40,Prefer not to say,South West
+CL01220,18-25,Female,South East
+CL01221,18-25,Male,North West
+CL01222,26-40,Prefer not to say,London
+CL01223,26-40,,South West
+CL01224,65-79,Female,Midlands
+CL01225,41-64,,North West
+CL01226,18-25,Male,South East
+CL01227,18-25,Female,South East
+CL01228,80+,Male,Yorkshire
+CL01229,65-79,Female,South West
+CL01230,18-25,Female,North West
+CL01231,18-25,Female,London
+CL01232,65-79,Male,Yorkshire
+CL01233,65-79,Female,South East
+CL01234,26-40,Male,South West
+CL01235,80+,Female,Yorkshire
+CL01236,41-64,,London
+CL01237,41-64,Male, london
+CL01238,26-40,Female,North West
+CL01239,26-40,Female,North West
+CL01240,41-64,Female,London
+CL01241,26-40,Female,Midlands
+CL01242,80+,Prefer not to say,North West
+CL01243,18-25,Prefer not to say,South West
+CL01244,18-25,,Yorkshire
+CL01245,41-64,Prefer not to say,South West
+CL01246,65-79,Prefer not to say,Midlands
+CL01247,65-79,Prefer not to say,Yorkshire
+CL01248,65-79,,South East
+CL01249,65-79,,Midlands
+CL01250,26-40,Female,South East
+CL01251,80+,Prefer not to say,South West
+CL01252,80+,,South East
+CL01253,26-40,Female,London
+CL01254,80+,Female,South West
+CL01255,18-25,,South West
+CL01256,80+,Prefer not to say,South West
+CL01257,65-79,Prefer not to say,Midlands
+CL01258,80+,Female,Midlands
+CL01259,65-79,Prefer not to say,Yorkshire
+CL01260,80+,,South East
+CL01261,65-79,Prefer not to say,South West
+CL01262,18-25,,Yorkshire
+CL01263,41-64,Prefer not to say,London
+CL01264,80+,Male,Yorkshire
+CL01265,41-64,Prefer not to say, london
+CL01266,65-79,Prefer not to say,Yorkshire
+CL01267,80+,,Yorkshire
+CL01268,26-40,Male,London
+CL01269,80+,Prefer not to say,Yorkshire
+CL01270,26-40,Male, london
+CL01271,41-64,Male,South West
+CL01272,26-40,Male, london
+CL01273,65-79,Male,South West
+CL01274,18-25,Prefer not to say,Midlands
+CL01275,41-64,,London
+CL01276,65-79,Male,South West
+CL01277,41-64,,London
+CL01278,41-64,Prefer not to say,South West
+CL01279,80+,Prefer not to say,Midlands
+CL01280,18-25,Prefer not to say,Midlands
+CL01281,41-64,,South West
+CL01282,18-25,,South West
+CL01283,65-79,Male, london
+CL01284,80+,Male,London
+CL01285,26-40,Prefer not to say,Midlands
+CL01286,80+,Male,Yorkshire
+CL01287,41-64,Prefer not to say, london
+CL01288,65-79,Prefer not to say,London
+CL01289,80+,Male,London
+CL01290,80+,Prefer not to say,London
+CL01291,80+,Male,North West
+CL01292,80+,Prefer not to say,North West
+CL01293,41-64,Male,North West
+CL01294,65-79,Female,Yorkshire
+CL01295,65-79,Female,South East
+CL01296,26-40,, london
+CL01297,41-64,Prefer not to say,London
+CL01298,65-79,,North West
+CL01299,18-25,Prefer not to say,Midlands
+CL01300,65-79,Prefer not to say,North West
+CL01301,26-40,, london
+CL01302,80+,Male,Yorkshire
+CL01303,26-40,Prefer not to say,London
+CL01304,26-40,Prefer not to say, london
+CL01305,18-25,Female, london
+CL01306,65-79,,Midlands
+CL01307,80+,,Midlands
+CL01308,18-25,Female,Yorkshire
+CL01309,80+,,Midlands
+CL01310,65-79,,Midlands
+CL01311,26-40,Female,Midlands
+CL01312,65-79,,South East
+CL01313,80+,Female,South West
+CL01314,26-40,Male,Midlands
+CL01315,80+,Female,South West
+CL01316,41-64,Prefer not to say, london
+CL01317,65-79,,London
+CL01318,18-25,Male, london
+CL01319,18-25,Female,London
+CL01320,65-79,Female, london
+CL01321,26-40,,London
+CL01322,26-40,Prefer not to say,Midlands
+CL01323,18-25,, london
+CL01324,80+,Male,Midlands
+CL01325,18-25,Male,North West
+CL01326,41-64,Male,Yorkshire
+CL01327,18-25,Male,Yorkshire
+CL01328,41-64,Prefer not to say,London
+CL01329,41-64,,North West
+CL01330,41-64,,Yorkshire
+CL01331,65-79,Female,North West
+CL01332,41-64,Male, london
+CL01333,65-79,, london
+CL01334,80+,Prefer not to say,North West
+CL01335,26-40,Male,London
+CL01336,26-40,Prefer not to say,Midlands
+CL01337,65-79,Male,North West
+CL01338,41-64,Male,Midlands
+CL01339,80+,Female,South West
+CL01340,41-64,Female,Yorkshire
+CL01341,18-25,,Yorkshire
+CL01342,41-64,Female,North West
+CL01343,26-40,,North West
+CL01344,26-40,Male, london
+CL01345,80+,,Midlands
+CL01346,65-79,Male,South East
+CL01347,18-25,Male,Midlands
+CL01348,18-25,Female,South East
+CL01349,18-25,,South East
+CL01350,18-25,Male,Midlands
+CL01351,26-40,Prefer not to say, london
+CL01352,26-40,Male,South East
+CL01353,26-40,Female,Midlands
+CL01354,18-25,Male, london
+CL01355,18-25,Female,Midlands
+CL01356,26-40,Prefer not to say,South West
+CL01357,65-79,,South East
+CL01358,18-25,Male,London
+CL01359,26-40,,North West
+CL01360,26-40,Prefer not to say,South West
+CL01361,80+,Male,North West
+CL01362,41-64,Prefer not to say,Yorkshire
+CL01363,26-40,Male, london
+CL01364,26-40,,London
+CL01365,41-64,,South East
+CL01366,41-64,Male,South West
+CL01367,80+,Female,South East
+CL01368,65-79,Male,South West
+CL01369,26-40,,North West
+CL01370,65-79,Female,London
+CL01371,41-64,Female,South West
+CL01372,26-40,Female,North West
+CL01373,65-79,Prefer not to say,London
+CL01374,65-79,Female,South East
+CL01375,65-79,Prefer not to say, london
+CL01376,41-64,Female,South East
+CL01377,26-40,,North West
+CL01378,26-40,Prefer not to say,London
+CL01379,80+,Female,London
+CL01380,41-64,Male,South East
+CL01381,41-64,Female,South East
+CL01382,41-64,Prefer not to say,Midlands
+CL01383,65-79,Male,North West
+CL01384,41-64,Male,London
+CL01385,41-64,Female,South West
+CL01386,80+,,London
+CL01387,80+,Female, london
+CL01388,26-40,,Midlands
+CL01389,18-25,Female,London
+CL01390,80+,Female,Midlands
+CL01391,26-40,,Yorkshire
+CL01392,41-64,Female,North West
+CL01393,26-40,Prefer not to say,South East
+CL01394,18-25,Prefer not to say,London
+CL01395,65-79,Prefer not to say,South East
+CL01396,41-64,Female,London
+CL01397,26-40,Female,South East
+CL01398,65-79,Prefer not to say,Yorkshire
+CL01399,80+,Female,North West
+CL01400,65-79,Male,South East
+CL01401,80+,Female,Yorkshire
+CL01402,41-64,Prefer not to say,South East
+CL01403,41-64,,Yorkshire
+CL01404,26-40,Male,South East
+CL01405,80+,Male,London
+CL01406,18-25,Female,London
+CL01407,65-79,Male,South West
+CL01408,26-40,Female, london
+CL01409,26-40,Male, london
+CL01410,41-64,Female,Midlands
+CL01411,65-79,Female,North West
+CL01412,80+,Female,London
+CL01413,80+,Male,South East
+CL01414,26-40,Female, london
+CL01415,26-40,Female,Yorkshire
+CL01416,41-64,Female,London
+CL01417,26-40,Male, london
+CL01418,41-64,Prefer not to say,London
+CL01419,65-79,Male,London
+CL01420,41-64,, london
+CL01421,65-79,Female,London
+CL01422,26-40,Male,South West
+CL01423,80+,Male,South East
+CL01424,41-64,Male,South East
+CL01425,26-40,Male,South West
+CL01426,41-64,Female,London
+CL01427,65-79,Female,Midlands
+CL01428,80+,Prefer not to say,London
+CL01429,80+,Female,South East
+CL01430,18-25,Prefer not to say, london
+CL01431,65-79,Female,South West
+CL01432,41-64,Male, london
+CL01433,65-79,,South East
+CL01434,41-64,Prefer not to say,London
+CL01435,65-79,Male,Midlands
+CL01436,65-79,Prefer not to say,South West
+CL01437,80+,Female,London
+CL01438,41-64,Male,South East
+CL01439,26-40,,Yorkshire
+CL01440,26-40,,Yorkshire
+CL01441,18-25,,South West
+CL01442,65-79,Prefer not to say, london
+CL01443,65-79,,London
+CL01444,26-40,Prefer not to say,South West
+CL01445,80+,, london
+CL01446,41-64,Female,North West
+CL01447,65-79,Female,London
+CL01448,65-79,,Midlands
+CL01449,80+,Prefer not to say,Midlands
+CL01450,26-40,Prefer not to say,Yorkshire
+CL01451,26-40,Female,North West
+CL01452,65-79,,Yorkshire
+CL01453,18-25,Prefer not to say,North West
+CL01454,18-25,Prefer not to say,South East
+CL01455,65-79,,South West
+CL01456,80+,Male,London
+CL01457,26-40,Female,Midlands
+CL01458,26-40,,North West
+CL01459,41-64,Male,North West
+CL01460,26-40,Male,North West
+CL01461,80+,,North West
+CL01462,65-79,Prefer not to say,Yorkshire
+CL01463,80+,Male, london
+CL01464,26-40,,Yorkshire
+CL01465,18-25,Female, london
+CL01466,26-40,Female,South East
+CL01467,65-79,Prefer not to say,South West
+CL01468,41-64,Female,Yorkshire
+CL01469,80+,,South East
+CL01470,41-64,,London
+CL01471,80+,Prefer not to say,Midlands
+CL01472,41-64,Prefer not to say,North West
+CL01473,41-64,,Yorkshire
+CL01474,18-25,,Midlands
+CL01475,41-64,Female,London
+CL01476,18-25,,Midlands
+CL01477,41-64,Male,South West
+CL01478,80+,,London
+CL01479,41-64,,South East
+CL01480,18-25,Prefer not to say,South East
+CL01481,26-40,Female,Midlands
+CL01482,26-40,Prefer not to say,South West
+CL01483,26-40,Prefer not to say, london
+CL01484,80+,Female,Midlands
+CL01485,80+,,South West
+CL01486,18-25,,Midlands
+CL01487,41-64,Prefer not to say,North West
+CL01488,26-40,, london
+CL01489,18-25,Prefer not to say,South East
+CL01490,26-40,Female,South East
+CL01491,41-64,Male,South West
+CL01492,41-64,Female,Yorkshire
+CL01493,41-64,, london
+CL01494,41-64,Male,North West
+CL01495,41-64,,South East
+CL01496,80+,Prefer not to say,Midlands
+CL01497,65-79,Female,South West
+CL01498,41-64,Prefer not to say,Midlands
+CL01499,41-64,, london
+CL01500,65-79,Prefer not to say,London
