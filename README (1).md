@@ -5,7 +5,7 @@ A two-page Power BI report analysing case data for a fictional advocacy charity:
 > **Note:** all data is synthetic (made up) and shaped like a CRM / case-management export. It contains no real people or organisations.
 
 ![Overview page](overview.png)
-![Data quality page](data-quality.png)
+![Data quality page](dataquality.png)
 
 ## The scenario
 
@@ -63,5 +63,5 @@ Power BI Desktop · Power Query · DAX · data modelling
 ## Files
 - `PowerBI_P.pbix` – the Power BI file
 - `PowerBI_P.pdf` – PDF export of both pages
-- `overview.png`, `data-quality.png` – screenshots
+- `overview.png`, `dataquality.png` – screenshots
 - `cases.csv`, `clients.csv`, `advocates.csv` – synthetic source data
